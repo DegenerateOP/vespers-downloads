@@ -27,6 +27,8 @@
 
 ### Fixed
 - The search box on the Presets page takes the typing keys only after you click it, and gives them back when you leave it.
+- Changing Unison on a Spectral oscillator no longer clicks while notes are held.
+- A new sound loaded while notes are held now arrives all at once, so you no longer hear a mix of half-changed settings.
 
 ## 1.0.0
 
