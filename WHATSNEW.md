@@ -2,7 +2,34 @@
 
 <!-- One list for everything: the pop-up inside Vespers, the update check and the GitHub release notes.
      Newest version first. Use only the headings New, Improved and Fixed, one line for each change.
-     A "show" note after a line gives it a "Show me" button: osc, macros, sample, effects, presets, menu, manual or about. -->
+     A "show" note after a line gives it a "Show me" button: osc, macros, sample, effects, arp, chords, space,
+     oneshots, recordings, visualizer, presets, banks, midi, linked, menu, manual or about. -->
+
+## 1.2.0
+
+### New
+- **Chords:** play whole chords with one key, in any of 16 scales. Build your own progressions, or start from 64 ready-made ones. <!-- show chords -->
+- **Strum:** the notes of a chord start one after another, like a harp. <!-- show chords -->
+- **Space, a 3D room:** put every sound somewhere around you, or send it along a path you draw. <!-- show space -->
+- **Piano roll in the arpeggiator:** draw your own patterns, or start from 48 ready-made ones. Randomize writes new ones, and Cascade lets the notes ring on. <!-- show arp -->
+- **Recordings:** Vespers keeps the last minutes of what you played. Pick the good part and drag it into your song. <!-- show recordings -->
+- **Visualizer:** 32 pictures that follow the sound, with effects, looks and your own images. <!-- show visualizer -->
+- **Linked copies:** one Vespers plays others, each with its own sound. <!-- show linked -->
+- **MIDI keyboards:** right-click almost anything, choose Assign to MIDI, and move a knob on your keyboard. <!-- show midi -->
+- **Banks:** keep presets in banks with a picture and a description, and share a bank as one file. <!-- show banks -->
+- **Two new effects,** Granulizer and Distortion. <!-- show effects -->
+- **Effect chains and macro presets** can be saved and loaded. <!-- show effects -->
+- **One-shots page:** link several folders for Craft, listen to what is in them, and choose which are tuned to C. <!-- show oneshots -->
+- **Chaos, Previous and History** beside Craft. Chaos throws every setting again, and the last 20 sounds are kept. <!-- show presets -->
+- **Drag notes into your song** as MIDI, from the arpeggiator and from a progression. **Send notes out as MIDI** plays other plugins. <!-- show menu -->
+
+### Improved
+- Noise has pitch, start, random, loop and once, and a picture you can drag. <!-- show osc -->
+- Envelopes can be drawn by hand, and the voice has vibrato. <!-- show osc -->
+- The name of the chord you play appears beside the piano, and the keys show their note names.
+- Bypass all effects with one switch.
+- Choose the window size in the Menu, and keep it for new windows. <!-- show menu -->
+- The Vespers folder has new places for textures, chains, progressions, paths and more.
 
 ## 1.1.0
 
