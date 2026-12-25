@@ -3,7 +3,36 @@
 <!-- One list for everything: the pop-up inside Vespers, the update check and the GitHub release notes.
      Newest version first. Use only the headings New, Improved and Fixed, one line for each change.
      A "show" note after a line gives it a "Show me" button: osc, macros, sample, effects, arp, chords, space,
-     oneshots, recordings, visualizer, presets, banks, midi, linked, menu, manual or about. -->
+     oneshots, recordings, visualizer, presets, banks, midi, linked, mix, matrix, wavetable, serum, themes, menu,
+     manual or about. -->
+
+## 1.3.0
+
+### New
+- **Mix page:** every sound, both filters and two busses side by side, with meters, faders, pan and solo. <!-- show mix -->
+- **Two busses:** send any sound to Bus 1 or Bus 2, each with its own effects, level and output. <!-- show mix -->
+- **A new Effects page:** a list you can drag into order, and wide cards with every knob. There is room for 24 effects. <!-- show effects -->
+- **More than one of the same effect,** such as two delays. Each has its own settings. <!-- show effects -->
+- **Five new effects:** Hyper, Flanger, Filter, Frequency shifter and Utility. <!-- show effects -->
+- **Splits** take the sound apart into low and high, three bands, or mid and side, with effects for each part. <!-- show effects -->
+- **Reset all effects** clears the whole page, and Undo brings it back. <!-- show effects -->
+- **Convert Serum 2 presets** turns your own Serum 2 presets into Vespers presets, with a report for each one. <!-- show serum -->
+- **Themes:** Vespers Dark, Forest Cottage and Dark Flowers. Copy one to make your own, with your colours and picture. <!-- show themes -->
+- **Macros switch things on:** turn a macro up and the effect, filter or oscillator it moves comes on with it. <!-- show macros -->
+- **Randomize and Fill** make new wavetables, or grow a full one out of what you drew. <!-- show wavetable -->
+- **LFO 9 and LFO 10,** and room for 64 connections. <!-- show matrix -->
+
+### Improved
+- The page buttons in the top bar have more room, and Presets comes first.
+- Macros, LFOs and envelopes have different marks around a knob. Point at a knob to see what moves it. <!-- show osc -->
+- Every note of a progression has its own loudness, and keeps it when you drag the chords into your song. <!-- show chords -->
+- Click a recording while it plays to jump to that point. <!-- show recordings -->
+- **The default eight** is a new macro preset with the macros of a new sound. <!-- show macros -->
+
+### Fixed
+- Inversion and Spread now work with Smooth movement, in Custom, and in progressions. <!-- show chords -->
+- Chords dragged into your song no longer play a whole chord on every note. Vespers offers to switch Chords off for you. <!-- show chords -->
+- Craft with Tune to C off now always keeps the pitch of your one-shots. <!-- show oneshots -->
 
 ## 1.2.0
 
