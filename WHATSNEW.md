@@ -6,6 +6,16 @@
      oneshots, recordings, visualizer, presets, banks, midi, linked, mix, matrix, wavetable, serum, themes, menu,
      manual or about. -->
 
+## 1.4.0
+
+### New
+- **The busses stand in the 3D room:** give Bus 1 and Bus 2 their own place, height and path, so an echo can circle round you while the sound stays put. Switch on In the room for each one. <!-- show space -->
+- **Move them like any knob:** LFOs, envelopes, macros and automation all reach the busses in the room. <!-- show space -->
+
+### Improved
+- Saved rooms remember where the busses stand. Rooms you already have leave them alone. <!-- show space -->
+- Scatter, Circle round me and Stand still take a bus along when it is in the room. <!-- show space -->
+
 ## 1.3.0
 
 ### New
